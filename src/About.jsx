@@ -1,7 +1,7 @@
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 
-export function About() {
+export function About(){
 
     return (
         <>
